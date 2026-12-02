@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Vim swap/backup files
+*.sw[lmnop]
+*~
+
+# Local backups and design sources (not part of the site)
+/assets.zip
+/dist.zip
+*.graffle
